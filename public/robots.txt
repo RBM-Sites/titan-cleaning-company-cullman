@@ -1,3 +1,4 @@
 User-agent: *
 Allow: /
 Sitemap: https://rbm-sites.github.io/titan-cleaning-company-cullman/sitemap.xml
+Sitemap: https://rbm-sites.github.io/titan-cleaning-company-cullman/news-sitemap.xml
