@@ -1,7 +1,7 @@
 {
   "version": 1,
   "repository": "RBM-Sites/titan-cleaning-company-cullman",
-  "public_artifact_sha256": "4d6b23c348cb5a4d69225278a634d0cf70e7a4d4a16ed5f2e1d78b432bf8c11a",
+  "public_artifact_sha256": "29c1313c7c7e2f2e157a785bc9417bd06e1e6fb5a84cb4e2feef2522c16ec783",
   "files": {
     "public/_headers": "11d0658161bbd264ec1225a02549e6e493da2c95ccc5223fe83dd97dad6d9440",
     "public/about/index.html": "1e20bc6c7c57065460e44a15948877a8d44a45d6795875630ff26b8ef21e841e",
@@ -20,7 +20,7 @@
     "public/news/index.html": "9cb5601669a6b09de4f125d4117aa5452798e2056a46a1fcae771703aff6cda0",
     "public/news/rss.xml": "ff4a432ecbe7f70b6c554cfd0c28c536f110834f915b347fd020bf600d889a8e",
     "public/robots.txt": "bf738afec92d099c0f0e192d34027168fc6bbcf4ae913ce86b96e4a7e8474cc3",
-    "public/sitemap.xml": "ca28bbb66d1c8d310bcb465afbeca25f83e2118bbec2c4943f63f91faf828a63",
+    "public/sitemap.xml": "dcf4625c328227c3a7bc37ba6cbeae26d5c82dcb00ebd73df2e0d6940b3d2f45",
     ".github/workflows/lbc-pages.yml": "63e8eab394bc432816d5939d21dc17cf304712078150736d6cd69cb56c8985a7"
   }
 }
